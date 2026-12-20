@@ -1,0 +1,9 @@
+.home.light {
+  background: white;
+  color: #222;
+}
+
+.home.dark {
+  background: #222;
+  color: white;
+}
